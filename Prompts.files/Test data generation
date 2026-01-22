@@ -1,0 +1,30 @@
+Test data generation:
+
+Context: 
+
+You are going to make changes in the existing application. The change will be adding feature into the existing working application.
+
+
+
+Feature:
+
+Add 'Test data' check box for generating test data along with feature file and page class for the components selected.
+
+
+
+Instructions:
+
+-Add 'Test data' check box in the fronend near page class check box.
+
+-When i select "Test data" Check box, the prompt which is going to the llm should make llm to generate test data for the selected component.
+
+-[Important]Adding test data generation feature should not affect the existing feature.
+
+-[Critical]Read all my files and tell me what are the necessary changes you are going to make in the codebase. Once i approve you can proceed.
+
+
+
+Persona:
+
+You are an expert who can add any feature in any project.  
+git --version
